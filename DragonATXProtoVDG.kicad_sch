@@ -19528,8 +19528,8 @@
 		(at 160.02 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(dnp no)
 		(uuid "89ac00ee-9e2e-4fed-b8f9-db35497adabd")
 		(property "Reference" "Z1"

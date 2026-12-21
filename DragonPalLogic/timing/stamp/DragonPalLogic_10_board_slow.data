@@ -16,7 +16,7 @@
 MODELDATA
 /*MODELDATA HEADER*/
 /*
- This file contains Slow Corner delays for the design using part EPM7064AETC44-10
+ This file contains Slow Corner delays for the design using part EPM7064STC44-10
  with speed grade 10, core voltage Auto, and temperature 2147483647 Celsius
 
 */
@@ -30,79 +30,43 @@ TIMESCALE "1ns";
 TIMINGDATA
 
 ARCDATA
-pos_Format__FSn__setup:
+pos_FSn__VClk__setup:
 RISE_CONSTRAINT( scalar ) {
-VALUES ("3.600");
+VALUES ("2.000");
 }
 
 FALL_CONSTRAINT( scalar ) {
-VALUES ("3.600");
+VALUES ("2.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_FSn__HSn__setup:
+pos_Format__VClk__setup:
 RISE_CONSTRAINT( scalar ) {
-VALUES ("3.600");
+VALUES ("2.000");
 }
 
 FALL_CONSTRAINT( scalar ) {
-VALUES ("3.600");
+VALUES ("2.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClk__VClkInterposer:interposer|DecaQuintCounter:DQCounter|iqa__setup:
+pos_HSn__VClk__setup:
 RISE_CONSTRAINT( scalar ) {
-VALUES ("1.200");
+VALUES ("2.000");
 }
 
 FALL_CONSTRAINT( scalar ) {
-VALUES ("1.200");
+VALUES ("2.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClk__VClkInterposer:interposer|DecaQuintCounter:DQCounter|iqa__setup:
-RISE_CONSTRAINT( scalar ) {
-VALUES ("1.200");
-}
-
-FALL_CONSTRAINT( scalar ) {
-VALUES ("1.200");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_Format__FSn__hold:
-RISE_CONSTRAINT( scalar ) {
-VALUES ("0.600");
-}
-
-FALL_CONSTRAINT( scalar ) {
-VALUES ("0.600");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_FSn__HSn__hold:
-RISE_CONSTRAINT( scalar ) {
-VALUES ("0.600");
-}
-
-FALL_CONSTRAINT( scalar ) {
-VALUES ("0.600");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClk__VClkInterposer:interposer|DecaQuintCounter:DQCounter|iqa__hold:
+pos_FSn__VClk__hold:
 RISE_CONSTRAINT( scalar ) {
 VALUES ("3.000");
 }
@@ -114,7 +78,7 @@ VALUES ("3.000");
 ENDARCDATA
 
 ARCDATA
-pos_VClk__VClkInterposer:interposer|DecaQuintCounter:DQCounter|iqa__hold:
+pos_Format__VClk__hold:
 RISE_CONSTRAINT( scalar ) {
 VALUES ("3.000");
 }
@@ -126,73 +90,13 @@ VALUES ("3.000");
 ENDARCDATA
 
 ARCDATA
-pos_FSn__CLK__delay:
-CELL_RISE( scalar ) {
-VALUES ("16.500");
+pos_HSn__VClk__hold:
+RISE_CONSTRAINT( scalar ) {
+VALUES ("3.000");
 }
 
-CELL_FALL( scalar ) {
-VALUES ("16.500");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_FSn__FormatClock__delay:
-CELL_RISE( scalar ) {
-VALUES ("16.500");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("16.500");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_FSn__FrmFormat__delay:
-CELL_RISE( scalar ) {
-VALUES ("9.600");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("9.600");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_FSn__HS__delay:
-CELL_RISE( scalar ) {
-VALUES ("16.500");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("16.500");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_HSn__HS__delay:
-CELL_RISE( scalar ) {
-VALUES ("10.000");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("10.000");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_HSn__HS__delay:
-CELL_RISE( scalar ) {
-VALUES ("10.000");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("10.000");
+FALL_CONSTRAINT( scalar ) {
+VALUES ("3.000");
 }
 
 ENDARCDATA
@@ -200,11 +104,11 @@ ENDARCDATA
 ARCDATA
 pos_VClk__CLK__delay:
 CELL_RISE( scalar ) {
-VALUES ("10.100");
+VALUES ("18.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("10.100");
+VALUES ("18.000");
 }
 
 ENDARCDATA
@@ -212,11 +116,23 @@ ENDARCDATA
 ARCDATA
 pos_VClk__CLK__delay:
 CELL_RISE( scalar ) {
-VALUES ("10.100");
+VALUES ("10.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("10.100");
+VALUES ("10.000");
+}
+
+ENDARCDATA
+
+ARCDATA
+pos_VClk__CSYNC_n__delay:
+CELL_RISE( scalar ) {
+VALUES ("18.000");
+}
+
+CELL_FALL( scalar ) {
+VALUES ("18.000");
 }
 
 ENDARCDATA
@@ -224,11 +140,11 @@ ENDARCDATA
 ARCDATA
 pos_VClk__FormatClock__delay:
 CELL_RISE( scalar ) {
-VALUES ("10.100");
+VALUES ("18.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("10.100");
+VALUES ("18.000");
 }
 
 ENDARCDATA
@@ -236,11 +152,23 @@ ENDARCDATA
 ARCDATA
 pos_VClk__FormatClock__delay:
 CELL_RISE( scalar ) {
-VALUES ("10.100");
+VALUES ("10.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("10.100");
+VALUES ("10.000");
+}
+
+ENDARCDATA
+
+ARCDATA
+pos_VClk__FrmFormat__delay:
+CELL_RISE( scalar ) {
+VALUES ("10.000");
+}
+
+CELL_FALL( scalar ) {
+VALUES ("10.000");
 }
 
 ENDARCDATA
@@ -248,11 +176,11 @@ ENDARCDATA
 ARCDATA
 pos_VClk__HS__delay:
 CELL_RISE( scalar ) {
-VALUES ("16.600");
+VALUES ("18.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("16.600");
+VALUES ("18.000");
 }
 
 ENDARCDATA
@@ -260,65 +188,53 @@ ENDARCDATA
 ARCDATA
 pos_VClk__LINE_PULSE__delay:
 CELL_RISE( scalar ) {
-VALUES ("16.600");
+VALUES ("18.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("16.600");
+VALUES ("18.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClkInterposer:interposer|q__HS__delay:
+pos_VClk__LUMA_CONTROL__delay:
 CELL_RISE( scalar ) {
-VALUES ("15.200");
+VALUES ("10.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("15.200");
+VALUES ("10.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClkInterposer:interposer|q__LINE_PULSE__delay:
+pos_VClk__PAD_LUMA__delay:
 CELL_RISE( scalar ) {
-VALUES ("15.200");
+VALUES ("18.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("15.200");
+VALUES ("18.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[0]__HS__delay:
+pos_VClk__VSYNC_n__delay:
 CELL_RISE( scalar ) {
-VALUES ("");
+VALUES ("10.000");
 }
 
 CELL_FALL( scalar ) {
-VALUES ("");
+VALUES ("10.000");
 }
 
 ENDARCDATA
 
 ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[0]__HS__delay:
-CELL_RISE( scalar ) {
-VALUES ("8.700");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("8.700");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[0]__LINE_PULSE__delay:
+_10.000__delay:
 CELL_RISE( scalar ) {
 VALUES ("");
 }
@@ -330,61 +246,13 @@ VALUES ("");
 ENDARCDATA
 
 ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[0]__LINE_PULSE__delay:
-CELL_RISE( scalar ) {
-VALUES ("8.700");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("8.700");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[4]__HS__delay:
+_10.000__delay:
 CELL_RISE( scalar ) {
 VALUES ("");
 }
 
 CELL_FALL( scalar ) {
 VALUES ("");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[4]__HS__delay:
-CELL_RISE( scalar ) {
-VALUES ("8.700");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("8.700");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[4]__LINE_PULSE__delay:
-CELL_RISE( scalar ) {
-VALUES ("");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("");
-}
-
-ENDARCDATA
-
-ARCDATA
-pos_VClkPulseGenerator:pulseGenerator|lpm_counter:count_rtl_0|dffs[4]__LINE_PULSE__delay:
-CELL_RISE( scalar ) {
-VALUES ("8.700");
-}
-
-CELL_FALL( scalar ) {
-VALUES ("8.700");
 }
 
 ENDARCDATA
