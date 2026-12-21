@@ -3,3 +3,6 @@
 *.lck
 production/
 DragonPalLogic/output_files
+DragonPalLogic/db
+DragonPalLogic/incremental_db
+DragonPalLogic2
