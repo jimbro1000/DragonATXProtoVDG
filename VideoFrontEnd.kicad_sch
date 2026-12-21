@@ -550,21 +550,19 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "R"
-				(at 0.762 0.508 0)
+				(at 0 0 90)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.016 1.016)
 					)
-					(justify left)
 				)
 			)
 			(property "Value" "R_Small"
-				(at 0.762 -1.016 0)
+				(at 1.778 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -667,8 +665,12 @@
 		)
 		(symbol "power:+5V"
 			(power)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -717,7 +719,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(effects
 					(font
@@ -768,8 +770,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(hide yes)
-					(name "+5V"
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -789,8 +790,12 @@
 		)
 		(symbol "power:GND"
 			(power)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -839,7 +844,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(effects
 					(font
@@ -866,8 +871,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1644,7 +1648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LMH1251 Y input series"
+		(property "Description" "Resistor, small symbol"
 			(at 100.33 60.96 0)
 			(effects
 				(font
@@ -1720,7 +1724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Pr attenuator, x0.69"
+		(property "Description" "Resistor, small symbol"
 			(at 63.5 96.52 0)
 			(effects
 				(font
@@ -1797,7 +1801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 157.48 93.98 0)
 			(effects
 				(font
@@ -1863,7 +1867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Pr attenuator, x0.69"
+		(property "Description" "Resistor, small symbol"
 			(at 71.12 101.6 0)
 			(effects
 				(font
@@ -1940,7 +1944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 63.5 53.34 0)
 			(effects
 				(font
@@ -2004,7 +2008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Pb attenuator, x0.69"
+		(property "Description" "Resistor, small symbol"
 			(at 63.5 121.92 0)
 			(effects
 				(font
@@ -2081,7 +2085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 71.12 104.14 0)
 			(effects
 				(font
@@ -2146,7 +2150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 71.12 129.54 0)
 			(effects
 				(font
@@ -2212,7 +2216,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Luma inverter reference"
+		(property "Description" "Resistor, small symbol"
 			(at 71.12 40.64 0)
 			(effects
 				(font
@@ -2402,7 +2406,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LMH1251 sync-on-Y series"
+		(property "Description" "Resistor, small symbol"
 			(at 109.22 76.2 0)
 			(effects
 				(font
@@ -2555,7 +2559,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 134.62 104.14 0)
 			(effects
 				(font
@@ -2734,7 +2738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 71.12 38.1 0)
 			(effects
 				(font
@@ -2912,7 +2916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Luma inverter input"
+		(property "Description" "Resistor, small symbol"
 			(at 63.5 63.5 0)
 			(effects
 				(font
@@ -3336,7 +3340,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Pb attenuator, x0.69"
+		(property "Description" "Resistor, small symbol"
 			(at 71.12 127 0)
 			(effects
 				(font
@@ -3413,7 +3417,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 157.48 99.06 0)
 			(effects
 				(font
@@ -3479,7 +3483,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Luma inverter reference"
+		(property "Description" "Resistor, small symbol"
 			(at 63.5 50.8 0)
 			(effects
 				(font
@@ -3632,7 +3636,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 134.62 88.9 0)
 			(effects
 				(font
@@ -3697,7 +3701,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 53.34 53.34 0)
 			(effects
 				(font
@@ -3951,7 +3955,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Luma inverter feedback, gain -2"
+		(property "Description" "Resistor, small symbol"
 			(at 81.28 71.12 0)
 			(effects
 				(font
