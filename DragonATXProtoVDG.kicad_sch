@@ -10411,10 +10411,10 @@
 		)
 		(uuid "993d32de-02ed-469c-951a-5643bf7b3214")
 	)
-	(text_box "22 and 23 are bound low for manual SD mode\n22 must be disconnected and 23 pulled high to enable auto mode"
+	(text_box "23 is pulled high for auto mode (datasheet recommended)\n22 is then an SD/HD status output and must stay unconnected\nFor manual SD mode tie both 22 and 23 low"
 		(exclude_from_sim no)
 		(at 260.35 60.96 0)
-		(size 21.59 15.875)
+		(size 21.59 24.13)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -10484,12 +10484,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b20d8d7-3275-4585-aeb7-576eb50e4b51")
-	)
-	(junction
-		(at 215.9 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42b2c192-22ac-4bfa-a877-34a3b59386b8")
 	)
 	(junction
 		(at 73.66 172.72)
@@ -10638,16 +10632,8 @@
 		(uuid "0633d10b-5303-4000-b58a-cd8ce4db94dc")
 	)
 	(no_connect
-		(at 93.98 100.33)
-		(uuid "088fa740-f80b-43fd-b633-85bd797c83f6")
-	)
-	(no_connect
 		(at 215.9 78.74)
 		(uuid "092852ba-fa38-4a45-ad3f-f201fe17c5ff")
-	)
-	(no_connect
-		(at 93.98 130.81)
-		(uuid "0d2ab038-fe68-4999-a8b3-075d75453c18")
 	)
 	(no_connect
 		(at 93.98 107.95)
@@ -10879,6 +10865,68 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 190.5) (xy 163.83 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc7fab44-94e8-44b2-acd5-f3d6df981080")
+	)
+	(wire
+		(pts
+			(xy 163.83 190.5) (xy 166.37 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3bbbde-3518-492a-8a82-756a57aabd58")
+	)
+	(wire
+		(pts
+			(xy 154.94 194.31) (xy 154.94 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e66746a-1fa2-466a-935d-0167ab50f679")
+	)
+	(wire
+		(pts
+			(xy 154.94 195.58) (xy 163.83 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6418eb0d-4f2b-4b03-ba49-72da38a47246")
+	)
+	(wire
+		(pts
+			(xy 154.94 195.58) (xy 149.86 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e87a0c2-5e2e-4e10-8f20-b4dbfffe728d")
+	)
+	(junction
+		(at 163.83 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2008f92c-a29d-469e-9bf8-05e97aa3cfe1")
+	)
+	(junction
+		(at 154.94 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc6a5ab8-9629-40f7-abb4-2ec3b9d87f3a")
+	)
+	(wire
+		(pts
 			(xy 153.67 22.86) (xy 157.48 22.86)
 		)
 		(stroke
@@ -11036,16 +11084,6 @@
 			(type default)
 		)
 		(uuid "1fd5faba-ef2f-46ca-8be3-2b57f045692f")
-	)
-	(wire
-		(pts
-			(xy 161.29 190.5) (xy 160.02 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20504a23-bf4c-49c2-acd7-afb3ee36c30c")
 	)
 	(wire
 		(pts
@@ -11729,16 +11767,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 194.31) (xy 154.94 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd7a8908-2844-440a-b620-e90cac0b0d48")
-	)
-	(wire
-		(pts
 			(xy 219.71 48.26) (xy 218.44 48.26)
 		)
 		(stroke
@@ -11979,16 +12007,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 91.44) (xy 215.9 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3ede13a-717c-4136-9129-e5845d77170f")
-	)
-	(wire
-		(pts
 			(xy 98.679 52.07) (xy 98.679 44.45)
 		)
 		(stroke
@@ -12026,6 +12044,70 @@
 			(type default)
 		)
 		(uuid "fead8607-b53d-4a6c-921e-c609e7cd7b2e")
+	)
+	(label "~{VSYNC}"
+		(at 93.98 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8395ddd3-caff-47bc-8555-939d5b70a8d6")
+	)
+	(global_label "~{CSYNC}"
+		(shape output)
+		(at 93.98 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee14c546-5d9f-4895-9956-0cb4de38cd08")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.5333 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "~{CSYNC}"
+		(shape input)
+		(at 153.67 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "939b94da-acbf-471d-8373-2706fc97a258")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.5333 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 153.67 38.1) (xy 157.48 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2c93974-1982-4a3c-8797-b3a39cf7a5e0")
 	)
 	(label "~{FS}"
 		(at 133.35 85.09 0)
@@ -13057,7 +13139,7 @@
 		)
 		(uuid "e811f672-7a13-49c0-8379-c9d7038fc4b5")
 	)
-	(label "~{FS}"
+	(label "~{VSYNC}"
 		(at 83.82 170.18 180)
 		(effects
 			(font
@@ -13297,7 +13379,7 @@
 			)
 		)
 	)
-	(global_label "phiB'"
+	(global_label "LMH_PB"
 		(shape input)
 		(at 215.9 88.9 180)
 		(fields_autoplaced yes)
@@ -13671,9 +13753,9 @@
 			)
 		)
 	)
-	(global_label "phiB'"
+	(global_label "Format"
 		(shape output)
-		(at 153.67 27.94 180)
+		(at 149.86 195.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13681,9 +13763,9 @@
 			)
 			(justify right)
 		)
-		(uuid "59a5fcb0-68d9-464e-918e-9f1320789300")
+		(uuid "5f2ea7d4-b760-4a65-a2ba-f25e351bf007")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 145.9072 27.94 0)
+			(at 140.283 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13693,24 +13775,24 @@
 			)
 		)
 	)
-	(global_label "Format"
-		(shape output)
-		(at 157.48 194.31 0)
+	(global_label "LMH_Y"
+		(shape input)
+		(at 215.9 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "5f2ea7d4-b760-4a65-a2ba-f25e351bf007")
+		(uuid "5fc72343-685e-47d1-968e-319788a360d4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.057 194.31 0)
+			(at 208.9 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -13733,28 +13815,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "phiA'"
-		(shape output)
-		(at 153.67 22.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "706aeb6f-f62c-4354-b643-00fbd1a0d3c5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.0886 22.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -13979,7 +14039,7 @@
 			)
 		)
 	)
-	(global_label "LUM'"
+	(global_label "LMH_YSYNC"
 		(shape input)
 		(at 214.63 91.44 180)
 		(fields_autoplaced yes)
@@ -14067,28 +14127,6 @@
 			)
 		)
 	)
-	(global_label "LUM'"
-		(shape output)
-		(at 153.67 17.78 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a4920699-f333-40c1-a912-e62103218932")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.27 17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "TDO"
 		(shape output)
 		(at 260.35 151.13 180)
@@ -14111,7 +14149,7 @@
 			)
 		)
 	)
-	(global_label "phiA'"
+	(global_label "LMH_PR"
 		(shape input)
 		(at 215.9 86.36 180)
 		(fields_autoplaced yes)
@@ -14146,6 +14184,28 @@
 		(uuid "ba823300-32a9-49aa-92c3-84f37c0d4b42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 211.282 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LMH_PR"
+		(shape input)
+		(at 153.67 22.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bbd9e014-faa8-466e-a220-376e71f118cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.0886 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14309,6 +14369,28 @@
 			)
 		)
 	)
+	(global_label "LMH_PB"
+		(shape input)
+		(at 153.67 27.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df733313-31c3-40c0-9556-878c43cbde9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 145.9072 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "phiA"
 		(shape input)
 		(at 218.44 140.97 180)
@@ -14415,6 +14497,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LMH_Y"
+		(shape input)
+		(at 153.67 17.78 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f4a04202-007a-4279-b7bf-b01f36dd4e15")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.67 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -14526,6 +14630,283 @@
 				)
 				(justify left)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 243.84 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "458bdf55-1910-4e02-b8be-9a5d4a570bd4")
+		(property "Reference" "C29"
+			(at 245.745 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 245.745 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 243.84 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/45171/kseries.pdf"
+			(at 243.84 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IC3 decoupling, place at pin 16"
+			(at 243.84 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "399-C0805C104M5RAC7800CT-ND"
+			(at 243.84 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "550d1fd1-4e56-4d8f-a593-090b3ea36f3a")
+		)
+		(pin "2"
+			(uuid "530c6d1d-548c-4df8-9b68-47281d66c207")
+		)
+		(instances
+			(project "DragonATXProtoVDG"
+				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 243.84 115.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40fc0773-c928-4f74-bd11-78e7bd6f26dd")
+		(property "Reference" "#PWR076"
+			(at 243.84 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 243.84 110.363 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "abd127af-2ede-4711-8252-963c72d1b6ba")
+		)
+		(instances
+			(project "DragonATXProtoVDG"
+				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f0dc7b9-1bb5-4d14-ac00-533e2b0ba0b7")
+		(property "Reference" "#PWR077"
+			(at 243.84 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 243.84 125.476 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "05965779-8f98-4bc8-a548-30d78ad1e59b")
+		)
+		(instances
+			(project "DragonATXProtoVDG"
+				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 157.48 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf25047e-21a9-46cd-b922-09b38d7e6e9f")
+		(property "Reference" "TP5"
+			(at 161.29 35.2425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_CSync"
+			(at 161.29 37.7825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 162.56 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 162.56 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "280f218e-cbf7-420c-b52d-a9bf76c05474")
+		)
+		(instances
+			(project "DragonATXProtoVDG"
+				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
+					(reference "TP5")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -14826,7 +15207,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K8"
+		(property "Value" "1K6"
 			(at 116.84 124.4599 0)
 			(effects
 				(font
@@ -14862,7 +15243,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-1.60KCRCT-ND"
 			(at 114.3 123.19 0)
 			(effects
 				(font
@@ -14981,7 +15362,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MC14053"
+		(property "Value" "74HCT4053"
 			(at 230.6194 157.988 0)
 			(effects
 				(font
@@ -14999,7 +15380,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://rocelec.widen.net/view/pdf/kdbfj5guvk/MOTOS09506-1.pdf?t.download=true&u=5oefqw"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74HC_HCT4053.pdf"
 			(at 228.6 138.43 0)
 			(effects
 				(font
@@ -15008,7 +15389,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Triple 2-channel analogue multiplexer, TTL-level control inputs"
 			(at 228.6 138.43 0)
 			(effects
 				(font
@@ -15017,7 +15398,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "296-2059-ND"
+		(property "DigiKey" "1727-3058-1-ND"
 			(at 228.6 138.43 0)
 			(effects
 				(font
@@ -15026,7 +15407,7 @@
 				(hide yes)
 			)
 		)
-		(property "Note" "obsolete use CD4053B"
+		(property "Note" "74HCT4053: TTL control thresholds for the CPLD outputs; pin-compatible with CD4053B/MC14053"
 			(at 228.6 138.43 0)
 			(effects
 				(font
@@ -15668,7 +16049,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-75.0CRCT-ND"
 			(at 157.48 154.94 0)
 			(effects
 				(font
@@ -17568,7 +17949,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "51pF"
+		(property "Value" "12pF"
 			(at 61.087 180.34 0)
 			(effects
 				(font
@@ -17595,7 +17976,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FIN crystal shunt; AD724 wants 10-30 pF total, FIN adds ~5 pF"
 			(at 58.42 179.07 0)
 			(effects
 				(font
@@ -17604,7 +17985,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "399-C0805C510F1GAC7800CT-ND"
+		(property "DigiKey" "399-C0805C120J5GAC7210CT-ND"
 			(at 58.42 179.07 0)
 			(effects
 				(font
@@ -17713,7 +18094,7 @@
 				)
 			)
 		)
-		(property "Value" "12K"
+		(property "Value" "24K"
 			(at 110.49 115.57 90)
 			(effects
 				(font
@@ -17748,7 +18129,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-24.0KCRCT-ND"
 			(at 110.49 118.11 0)
 			(effects
 				(font
@@ -18261,7 +18642,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" ""
+		(property "DigiKey" "311-2.70KHRCT-ND"
 			(at 210.82 82.55 0)
 			(effects
 				(font
@@ -18449,7 +18830,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-75.0CRCT-ND"
 			(at 157.48 165.1 0)
 			(effects
 				(font
@@ -18669,7 +19050,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 93.98 162.56 0)
 			(effects
 				(font
@@ -19019,7 +19400,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-75.0CRCT-ND"
 			(at 157.48 175.26 0)
 			(effects
 				(font
@@ -19107,7 +19488,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-8.20KCRCT-ND"
 			(at 114.3 113.03 0)
 			(effects
 				(font
@@ -20921,7 +21302,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ATF1502ASL-xAx44"
+		(property "Value" "ATF1504ASL-25AU44"
 			(at 80.9341 92.456 0)
 			(effects
 				(font
@@ -21655,7 +22036,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" ""
+		(property "DigiKey" "311-10.0KHRCT-ND"
 			(at 233.68 101.6 0)
 			(effects
 				(font
@@ -21884,7 +22265,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 163.83 190.5 90)
+		(at 163.83 193.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21893,19 +22274,21 @@
 		(fields_autoplaced yes)
 		(uuid "e0dd402b-e872-49f8-82a9-f4782f9172ff")
 		(property "Reference" "R4"
-			(at 163.83 185.42 90)
+			(at 165.735 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "10K"
-			(at 163.83 187.96 90)
+			(at 165.735 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
@@ -21926,7 +22309,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Format pull-up: jumper open = high (NTSC)"
 			(at 163.83 190.5 0)
 			(effects
 				(font
@@ -21935,7 +22318,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey" "CF14JT6K80CT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 163.83 190.5 0)
 			(effects
 				(font
@@ -23022,6 +23405,47 @@
 				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
 					(reference "#PWR038")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 180.34 55.88)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "def1aae5-9d4f-45c8-9b23-0dc5b6ba4027")
+		(property "Sheetname" "Video front end"
+			(at 180.34 55.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VideoFrontEnd.kicad_sch"
+			(at 180.34 66.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DragonATXProtoVDG"
+				(path "/ecdc7bf3-2e40-49cd-bc4c-ef5d00bcfe42"
+					(page "2")
 				)
 			)
 		)
